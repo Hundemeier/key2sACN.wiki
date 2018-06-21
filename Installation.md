@@ -19,3 +19,11 @@ To mark a file as executable execute the following:
 with the example from above:
 
 `sudo chmod 755 key2sACN_arm`
+
+## Starting and access the GUI
+
+To start the executable, simply call its name like `sudo ./key2sACN_arm` with root privileges.
+
+If you want to access the webgui to configure the software, you need a device that is in the same network and call one of the printed address. If you want to access the GUI from the same machine as the host on which the software is running, simply call `localhost:<portnumber>` instead of `<IP>:<portnumber>`. 
+
+The GUI refreshes its data every second, so if multiple users are changing data it will be showed to all other users a second later.
